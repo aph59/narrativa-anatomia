@@ -19,9 +19,11 @@ de relato y colofón.
 | Documento | Contenido |
 |---|---|
 | [`docs/01-reglas-narrativa.md`](docs/01-reglas-narrativa.md) | Formato, reglas de composición, créditos y cotejo |
+| [`docs/02-reglas-ensayo.md`](docs/02-reglas-ensayo.md) | Lo que añade el ensayo: rúbrica, fecha, citas, notas y limpieza del OCR |
 | [`scripts/typeset.py`](scripts/typeset.py) | Compositor de PDF (A5, justificado, partición, folios) |
 | [`ejemplos/quiroga.json`](ejemplos/quiroga.json) | Entrada de ejemplo con el cuento completo |
-| [`ejemplos/el-almohadon-de-plumas.pdf`](ejemplos/el-almohadon-de-plumas.pdf) | Resultado compuesto |
+| [`ejemplos/el-almohadon-de-plumas.pdf`](ejemplos/el-almohadon-de-plumas.pdf) | Resultado compuesto (cuento) |
+| [`ejemplos/larra.json`](ejemplos/larra.json) · [`ejemplos/vuelva-usted-manana.pdf`](ejemplos/vuelva-usted-manana.pdf) | Ensayo de Larra y su resultado |
 
 ## Uso
 

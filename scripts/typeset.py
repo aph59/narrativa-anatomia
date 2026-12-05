@@ -139,7 +139,7 @@ class Composer:
         for k in range(len(partes) - 1, 0, -1):
             cuerpo, cola = "".join(partes[:k]), "".join(partes[k:])
             # tres letras mínimo a cada lado, sin contar el guion
-            if len(cuerpo) >= 3 and len(cola) >= 3:
+            if len(cuerpo) >= 4 and len(cola) >= 4:
                 out.append((pre + cuerpo + "-", cola + post))
         return out
 
@@ -157,7 +157,7 @@ class Composer:
                 cur = trial
                 continue
             placed = False
-            if cur and seguidos < 2 and word != ultimo_cortado:      # nunca más de dos cortes seguidos
+            if cur and seguidos < 1 and word != ultimo_cortado:      # nunca más de dos cortes seguidos
                 for head, tail in self._splits(word):
                     if c.stringWidth(" ".join(cur + [head]), "Crimson", BODY_SIZE) <= avail:
                         lines.append(cur + [head])
@@ -221,6 +221,16 @@ def main():
         y -= 11 * mm
     c.setFont("Crimson-It", 12)
     c.drawCentredString(W / 2, y - 6 * mm, data["autor"])
+    y -= 6 * mm
+    if data.get("rubrica"):
+        c.setFont("Crimson-Semi", 8.6)
+        c.drawCentredString(W / 2, y - 9 * mm, " ".join(data["rubrica"].upper()))
+        y -= 9 * mm
+    if data.get("fecha"):
+        c.setFont("Crimson-It", 9.2)
+        c.setFillGray(0.35)
+        c.drawCentredString(W / 2, y - 6 * mm, data["fecha"])
+        c.setFillGray(0)
     c.setFont("Crimson", 8)
     c.setFillGray(0.45)
     c.drawCentredString(W / 2, M_BOT + 6 * mm, data.get("coleccion", ""))
