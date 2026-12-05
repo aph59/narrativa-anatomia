@@ -1,0 +1,955 @@
+{
+ "titulo": "Rimas",
+ "autor": "Gustavo Adolfo Bécquer",
+ "subtitulo": "Selección de doce rimas",
+ "nota": "Texto: Rimas de Gustavo Adolfo Bécquer (1836-1870), según la edición de\nsus Obras completas (Madrid, 1885).\n\nAutor fallecido en 1870: obra en dominio público.\n\nSe respeta la ortografía de la edición (digais, á): no se moderniza.\nLos versos quebrados conservan la sangría del original.\n\nComposición: A5, Crimson Text 11/16, verso a bandera sin partición.\nEdición de práctica, 2026.",
+ "colofon": "Compuesto en Crimson Text 11/16\nA5 · 2026\n\nTexto en dominio público · edición de práctica",
+ "poemas": [
+  {
+   "numero": "I",
+   "estrofas": [
+    [
+     {
+      "t": "Yo sé un himno gigante y extraño",
+      "sangria": true
+     },
+     {
+      "t": "Que anuncia en la noche del alma una aurora,",
+      "sangria": false
+     },
+     {
+      "t": "Y estas páginas son de ese himno",
+      "sangria": false
+     },
+     {
+      "t": "Cadencias que el aire dilata en las sombras.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Yo quisiera escribirle, del hombre",
+      "sangria": true
+     },
+     {
+      "t": "Domando el rebelde, mezquino idioma,",
+      "sangria": false
+     },
+     {
+      "t": "Con palabras que fuesen á un tiempo",
+      "sangria": false
+     },
+     {
+      "t": "Suspiros y risas, colores y notas.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Pero en vano es luchar; que no hay cifra",
+      "sangria": true
+     },
+     {
+      "t": "Capaz de encerrarlo, y apenas ¡oh hermosa!",
+      "sangria": false
+     },
+     {
+      "t": "Si, teniendo en mis manos las tuyas,",
+      "sangria": false
+     },
+     {
+      "t": "Pudiera, al oirlo, cantártelo á solas.",
+      "sangria": false
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "IV",
+   "estrofas": [
+    [
+     {
+      "t": "No digais que agotado su tesoro,",
+      "sangria": false
+     },
+     {
+      "t": "De asuntos falta, enmudeció la lira:",
+      "sangria": false
+     },
+     {
+      "t": "Podrá no haber poetas; pero siempre",
+      "sangria": false
+     },
+     {
+      "t": "Habrá poesía.",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras las ondas de la luz al beso",
+      "sangria": false
+     },
+     {
+      "t": "Palpiten encendidas;",
+      "sangria": true
+     },
+     {
+      "t": "Mientras el sol las desgarradas nubes",
+      "sangria": false
+     },
+     {
+      "t": "De fuego y oro vista;",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras el aire en su regazo lleve",
+      "sangria": false
+     },
+     {
+      "t": "Perfumes y armonías;",
+      "sangria": true
+     },
+     {
+      "t": "Mientras haya en el mundo primavera,",
+      "sangria": false
+     },
+     {
+      "t": "¡Habrá poesía!",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras la ciencia á descubrir no alcance",
+      "sangria": false
+     },
+     {
+      "t": "Las fuentes de la vida,",
+      "sangria": true
+     },
+     {
+      "t": "Y en el mar ó en el cielo haya un abismo",
+      "sangria": false
+     },
+     {
+      "t": "Que al cálculo resista;",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras la humanidad siempre avanzando",
+      "sangria": false
+     },
+     {
+      "t": "No sepa á do camina;",
+      "sangria": true
+     },
+     {
+      "t": "Mientras haya un misterio para el hombre,",
+      "sangria": false
+     },
+     {
+      "t": "¡Habrá poesía!",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras sintamos que se alegra el alma,",
+      "sangria": false
+     },
+     {
+      "t": "Sin que los labios rían;",
+      "sangria": true
+     },
+     {
+      "t": "Mientras se llore sin que el llanto acuda",
+      "sangria": false
+     },
+     {
+      "t": "A nublar la pupila;",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras el corazón y la cabeza",
+      "sangria": false
+     },
+     {
+      "t": "Batallando prosigan;",
+      "sangria": true
+     },
+     {
+      "t": "Mientras haya esperanzas y recuerdos,",
+      "sangria": false
+     },
+     {
+      "t": "¡Habrá poesía!",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras haya unos ojos que reflejen",
+      "sangria": false
+     },
+     {
+      "t": "Los ojos que los miran;",
+      "sangria": true
+     },
+     {
+      "t": "Mientras responda el labio suspirando",
+      "sangria": false
+     },
+     {
+      "t": "Al labio que suspira;",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Mientras sentirse puedan en un beso",
+      "sangria": false
+     },
+     {
+      "t": "Dos almas confundidas;",
+      "sangria": true
+     },
+     {
+      "t": "Mientras exista una mujer hermosa,",
+      "sangria": false
+     },
+     {
+      "t": "¡Habrá poesía!",
+      "sangria": true
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "XI",
+   "estrofas": [
+    [
+     {
+      "t": "Yo soy ardiente, yo soy morena,",
+      "sangria": true
+     },
+     {
+      "t": "Yo soy el símbolo de la pasión;",
+      "sangria": false
+     },
+     {
+      "t": "De ansia de goces mi alma está llena.",
+      "sangria": false
+     },
+     {
+      "t": "— ¿A mí me buscas? — No es á tí; no.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "—Mi frente es pálida; mis trenzas de oro:",
+      "sangria": true
+     },
+     {
+      "t": "Puedo brindarte dichas sin fin;",
+      "sangria": false
+     },
+     {
+      "t": "Yo de ternura guardo un tesoro.",
+      "sangria": false
+     },
+     {
+      "t": "—¿A mí me llamas?—No; no es á tí.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "—Yo soy un sueño, un imposible,",
+      "sangria": true
+     },
+     {
+      "t": "Vano fantasma de niebla y luz;",
+      "sangria": false
+     },
+     {
+      "t": "Soy incorpórea, soy intangible;",
+      "sangria": false
+     },
+     {
+      "t": "No puedo amarte.—¡Oh, ven; ven tú!",
+      "sangria": false
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "XXI",
+   "estrofas": [
+    [
+     {
+      "t": "¿Qué es poesía? dices mientras clavas",
+      "sangria": true
+     },
+     {
+      "t": "En mi pupila tu pupila azul;",
+      "sangria": false
+     },
+     {
+      "t": "¿Qué es poesía? ¿Y tú me lo proguntas?",
+      "sangria": false
+     },
+     {
+      "t": "Poesía... eres tú.",
+      "sangria": true
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "XXIII",
+   "estrofas": [
+    [
+     {
+      "t": "Por una mirada, un mundo;",
+      "sangria": true
+     },
+     {
+      "t": "Por una sonrisa, un cielo;",
+      "sangria": false
+     },
+     {
+      "t": "Por un beso... ¡yo no sé",
+      "sangria": false
+     },
+     {
+      "t": "Qué te diera por un beso!",
+      "sangria": false
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "XXX",
+   "estrofas": [
+    [
+     {
+      "t": "Asomaba á sus ojos una lágrima",
+      "sangria": true
+     },
+     {
+      "t": "y á mi labio una frase de perdón;",
+      "sangria": false
+     },
+     {
+      "t": "Habló el orgullo y se enjugó su llanto,",
+      "sangria": false
+     },
+     {
+      "t": "Y la frase en mis labios espiró.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Yo voy por un camino, ella por otro;",
+      "sangria": true
+     },
+     {
+      "t": "Pero al pensar en nuestro mutuo amor,",
+      "sangria": false
+     },
+     {
+      "t": "Yo digo aún: ¿por qué callé aquel día?",
+      "sangria": false
+     },
+     {
+      "t": "Y ella dirá: ¿por qué no lloré yo?",
+      "sangria": false
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "XXXIX",
+   "estrofas": [
+    [
+     {
+      "t": "¿A qué me lo decís? lo sé: es mudable,",
+      "sangria": false
+     },
+     {
+      "t": "Es altanera y vana y caprichosa;",
+      "sangria": false
+     },
+     {
+      "t": "Antes que el sentimiento de su alma,",
+      "sangria": false
+     },
+     {
+      "t": "Brotará el agua de la estéril roca.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Sé que en su corazón, nido de sierpes,",
+      "sangria": false
+     },
+     {
+      "t": "No hay una fibra que al amor responda;",
+      "sangria": false
+     },
+     {
+      "t": "Que es una estatua inanimada... pero...",
+      "sangria": false
+     },
+     {
+      "t": "Es tan hermosa!",
+      "sangria": true
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "XLI",
+   "estrofas": [
+    [
+     {
+      "t": "Tú eras el huracán, y yo la alta",
+      "sangria": true
+     },
+     {
+      "t": "Torre que desafía su poder;",
+      "sangria": true
+     },
+     {
+      "t": "¡Tenías que estrellarte ó abatirme!...",
+      "sangria": false
+     },
+     {
+      "t": "¡No pudo ser!",
+      "sangria": true
+     },
+     {
+      "t": "Tú eras el Oceano, y yo la enhiesta",
+      "sangria": false
+     },
+     {
+      "t": "Roca que firme aguarda su vaivén:",
+      "sangria": false
+     },
+     {
+      "t": "¡Tenías que romperte ó que arrancarme!...",
+      "sangria": false
+     },
+     {
+      "t": "¡No pudo ser!",
+      "sangria": true
+     },
+     {
+      "t": "Hermosa tú, yo altivo; acostumbrados",
+      "sangria": true
+     },
+     {
+      "t": "Uno á arrollar, el otro á no ceder;",
+      "sangria": false
+     },
+     {
+      "t": "La senda estrecha, inevitable el choque...",
+      "sangria": false
+     },
+     {
+      "t": "¡No pudo ser!",
+      "sangria": true
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "XLIV",
+   "estrofas": [
+    [
+     {
+      "t": "Como en un libro abierto",
+      "sangria": true
+     },
+     {
+      "t": "Leo de tus pupilas en el fondo;",
+      "sangria": false
+     },
+     {
+      "t": "¿A qué fingir el labio",
+      "sangria": true
+     },
+     {
+      "t": "Risas que se desmienten con los ojos?",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "¡Llora! No te avergüences",
+      "sangria": true
+     },
+     {
+      "t": "De confesar que me quisiste un poco.",
+      "sangria": false
+     },
+     {
+      "t": "¡Llora! Nadie nos mira.",
+      "sangria": true
+     },
+     {
+      "t": "Ya ves; yo soy un hombre... ¡y también lloro!",
+      "sangria": false
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "LIII",
+   "estrofas": [
+    [
+     {
+      "t": "Volverán las oscuras golondrinas",
+      "sangria": false
+     },
+     {
+      "t": "En tu balcón sus nidos á colgar,",
+      "sangria": false
+     },
+     {
+      "t": "Y, otra vez, con el ala á sus cristales",
+      "sangria": false
+     },
+     {
+      "t": "Jugando llamarán.",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Pero aquellas que el vuelo refrenaban",
+      "sangria": false
+     },
+     {
+      "t": "Tu hermosura y mi dicha á contemplar,",
+      "sangria": false
+     },
+     {
+      "t": "Aquellas que aprendieron nuestros nombres...",
+      "sangria": false
+     },
+     {
+      "t": "Esas... ¡no volverán!",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Volverán las tupidas madreselvas",
+      "sangria": false
+     },
+     {
+      "t": "De tu jardín las tapias á escalar,",
+      "sangria": false
+     },
+     {
+      "t": "Y otra vez á la tarde, aun más hermosas,",
+      "sangria": false
+     },
+     {
+      "t": "Sus flores se abrirán;",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Pero aquéllas, cuajadas de rocío,",
+      "sangria": false
+     },
+     {
+      "t": "Cuyas gotas mirábamos temblar",
+      "sangria": false
+     },
+     {
+      "t": "Y caer, como lágrimas del día...",
+      "sangria": false
+     },
+     {
+      "t": "Esas... ¡no volverán!",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Volverán del amor en tus oídos",
+      "sangria": false
+     },
+     {
+      "t": "Las palabras ardientes á sonar;",
+      "sangria": false
+     },
+     {
+      "t": "Tu corazón de su profundo sueño",
+      "sangria": false
+     },
+     {
+      "t": "Tal vez despertará;",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Pero mudo y absorto y de rodillas,",
+      "sangria": false
+     },
+     {
+      "t": "Como se adora á Dios ante su altar,",
+      "sangria": false
+     },
+     {
+      "t": "Como yo te he querido... desengáñate,",
+      "sangria": false
+     },
+     {
+      "t": "Así no te querrán!",
+      "sangria": true
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "LXI",
+   "estrofas": [
+    [
+     {
+      "t": "Al ver mis horas de fiebre",
+      "sangria": false
+     },
+     {
+      "t": "É insomnio lentas pasar,",
+      "sangria": false
+     },
+     {
+      "t": "A la orilla de mi lecho,",
+      "sangria": false
+     },
+     {
+      "t": "¿Quién se sentará?",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Cuando la trémula mano",
+      "sangria": false
+     },
+     {
+      "t": "Tienda, próximo á espirar,",
+      "sangria": false
+     },
+     {
+      "t": "Buscando una mano amiga,",
+      "sangria": false
+     },
+     {
+      "t": "¿Quién la estrechará?",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Cuando la muerte vidríe",
+      "sangria": false
+     },
+     {
+      "t": "De mis ojos el cristal,",
+      "sangria": false
+     },
+     {
+      "t": "Mis párpados aún abiertos,",
+      "sangria": false
+     },
+     {
+      "t": "¿Quién los cerrará?",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Cuando la campana suene",
+      "sangria": false
+     },
+     {
+      "t": "(Si suena en mi funeral),",
+      "sangria": false
+     },
+     {
+      "t": "Una oración al oirla,",
+      "sangria": false
+     },
+     {
+      "t": "¿Quién murmurará?",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "Cuando mis pálidos restos",
+      "sangria": false
+     },
+     {
+      "t": "Oprima la tierra ya,",
+      "sangria": false
+     },
+     {
+      "t": "Sobre la olvidada fosa,",
+      "sangria": false
+     },
+     {
+      "t": "¿Quién vendrá á llorar?",
+      "sangria": true
+     }
+    ],
+    [
+     {
+      "t": "¿Quién, en fin, al otro día,",
+      "sangria": false
+     },
+     {
+      "t": "Cuando el sol vuelva á brillar,",
+      "sangria": false
+     },
+     {
+      "t": "De que pasé por el mundo,",
+      "sangria": false
+     },
+     {
+      "t": "¿Quién se acordará?",
+      "sangria": true
+     }
+    ]
+   ]
+  },
+  {
+   "numero": "LXXVI",
+   "estrofas": [
+    [
+     {
+      "t": "En la imponente nave",
+      "sangria": true
+     },
+     {
+      "t": "Del templo bizantino,",
+      "sangria": true
+     },
+     {
+      "t": "Ví la gótica tumba, á la indecisa",
+      "sangria": false
+     },
+     {
+      "t": "Luz que temblaba en los pintados vidrios.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Las manos sobre el pecho,",
+      "sangria": true
+     },
+     {
+      "t": "Y en las manos un libro,",
+      "sangria": true
+     },
+     {
+      "t": "Una mujer hermosa reposaba",
+      "sangria": false
+     },
+     {
+      "t": "Sobre la urna, del cincel prodigio.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Del cuerpo abandonado",
+      "sangria": true
+     },
+     {
+      "t": "Al dulce peso hundido,",
+      "sangria": true
+     },
+     {
+      "t": "Cual si de blanda pluma y raso fuera,",
+      "sangria": false
+     },
+     {
+      "t": "Se plegaba su lecho de granito.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "De la postrer sonrisa",
+      "sangria": true
+     },
+     {
+      "t": "El resplandor divino",
+      "sangria": true
+     },
+     {
+      "t": "Guardaba el rostro, como el cielo guarda",
+      "sangria": false
+     },
+     {
+      "t": "Del sol que muere el rayo fugitivo.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Del cabezal de piedra",
+      "sangria": true
+     },
+     {
+      "t": "Sentados en el filo,",
+      "sangria": true
+     },
+     {
+      "t": "Dos ángeles, el dedo sobre el labio,",
+      "sangria": false
+     },
+     {
+      "t": "Imponían silencio en el recinto.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "No parecía muerta;",
+      "sangria": true
+     },
+     {
+      "t": "De los arcos macizos",
+      "sangria": true
+     },
+     {
+      "t": "Parecía dormir en la penumbra,",
+      "sangria": false
+     },
+     {
+      "t": "Y que en sueños veía el paraíso.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Me acerqué de la nave",
+      "sangria": true
+     },
+     {
+      "t": "Al ángulo sombrío,",
+      "sangria": true
+     },
+     {
+      "t": "Como quien llega con callada planta",
+      "sangria": false
+     },
+     {
+      "t": "Junto á la cuna donde duerme un niño.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "La contemplé un momento,",
+      "sangria": true
+     },
+     {
+      "t": "Y aquel resplandor tibio,",
+      "sangria": true
+     },
+     {
+      "t": "Aquel lecho de piedra que ofrecía",
+      "sangria": false
+     },
+     {
+      "t": "Próximo al muro otro lugar vacío;",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "En el alma avivaron",
+      "sangria": true
+     },
+     {
+      "t": "La sed de lo infinito,",
+      "sangria": true
+     },
+     {
+      "t": "El ansia de esa vida de la muerte,",
+      "sangria": false
+     },
+     {
+      "t": "Para la que un instante son los siglos...",
+      "sangria": false
+     },
+     {
+      "t": ". . . . . . . . . . . . . . .",
+      "sangria": false
+     },
+     {
+      "t": ". . . . . . . . . . . . . . .",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "Cansado del combate",
+      "sangria": true
+     },
+     {
+      "t": "En que luchando vivo,",
+      "sangria": true
+     },
+     {
+      "t": "Alguna vez recuerdo con envidia",
+      "sangria": false
+     },
+     {
+      "t": "Aquel rincón oscuro y escondido.",
+      "sangria": false
+     }
+    ],
+    [
+     {
+      "t": "De aquella muda y pálida",
+      "sangria": true
+     },
+     {
+      "t": "Mujer, me acuerdo y digo:",
+      "sangria": true
+     },
+     {
+      "t": "¡Oh, qué amor tan callado el de la muerte!",
+      "sangria": false
+     },
+     {
+      "t": "¡Qué sueño el del sepulcro tan tranquilo!",
+      "sangria": false
+     }
+    ]
+   ]
+  }
+ ]
+}
